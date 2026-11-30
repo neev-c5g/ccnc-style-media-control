@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "settings": [
+    {
+      "key": "navi_swap_enabled",
+      "type": "toggle",
+      "default": true,
+      "title": "NAV 버튼 반전 및 음성 검색",
+      "description": "NAV를 짧게 누르면 통합검색과 음성인식이 시작되고, 길게 누르면 검색·경로가 열립니다.",
+      "apply": "live"
+    }
+  ]
+}
