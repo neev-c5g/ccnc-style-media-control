@@ -1,3 +1,6 @@
+> **이 프로젝트는 [New Generation Theme for 5W](https://github.com/neev-c5g/new-gen-theme-for-5w)로 통합되었습니다.**
+> 하단바 미디어 표시와 오른쪽 위젯은 이제 하나의 모드(New Generation Theme)로 배포됩니다. 새 설치와 업데이트는 위 저장소의 [릴리스](https://github.com/neev-c5g/new-gen-theme-for-5w/releases/latest)를 이용해 주세요. 설치 전에 [웹 시뮬레이터](https://neev-c5g.github.io/new-gen-theme-for-5w/)에서 화면을 눌러 볼 수 있습니다. 이 저장소는 더 이상 업데이트하지 않습니다.
+
 # ccNC Style Media Control
 
 5W 내비게이션에서 미디어 정보와 오른쪽 위젯을 더 편하게 사용할 수 있도록 만든 테마입니다. [원본 프로젝트](https://github.com/neev-c5g/ccnc-theme-for-5w)의 공개 소스를 분리했습니다. 현재 배포 중인 버전은 0.1.45 베타입니다.
